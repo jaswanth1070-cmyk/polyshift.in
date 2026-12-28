@@ -1,0 +1,92 @@
+[
+  {
+    "id": "seed-1001",
+    "actionType": "collection",
+    "itemName": "PET bottles",
+    "quantityKg": 42.5,
+    "estimatedPlasticReducedKg": 42.5,
+    "locationOrZone": "Riverside Park",
+    "notes": "Saturday shoreline sweep",
+    "createdAt": "2026-11-28T09:30:00.000Z"
+  },
+  {
+    "id": "seed-1002",
+    "actionType": "segregation",
+    "itemName": "Mixed packaging",
+    "quantityKg": 31,
+    "estimatedPlasticReducedKg": 24.8,
+    "locationOrZone": "North Market",
+    "notes": "Sorted at source; clean stream recovered",
+    "createdAt": "2026-11-29T13:15:00.000Z"
+  },
+  {
+    "id": "seed-1003",
+    "actionType": "replacement",
+    "itemName": "Reusable shopping bags",
+    "quantityKg": 18,
+    "estimatedPlasticReducedKg": 18,
+    "locationOrZone": "Central Market",
+    "notes": "Single-use carrier bags avoided",
+    "createdAt": "2026-11-30T10:00:00.000Z"
+  },
+  {
+    "id": "seed-1004",
+    "actionType": "collection",
+    "itemName": "Food wrappers",
+    "quantityKg": 26.4,
+    "estimatedPlasticReducedKg": 26.4,
+    "locationOrZone": "East District",
+    "notes": "",
+    "createdAt": "2026-12-01T08:45:00.000Z"
+  },
+  {
+    "id": "seed-1005",
+    "actionType": "replacement",
+    "itemName": "Refill station use",
+    "quantityKg": 12,
+    "estimatedPlasticReducedKg": 15,
+    "locationOrZone": "Civic Campus",
+    "notes": "Avoided disposable water bottles",
+    "createdAt": "2026-12-02T15:20:00.000Z"
+  },
+  {
+    "id": "seed-1006",
+    "actionType": "segregation",
+    "itemName": "HDPE containers",
+    "quantityKg": 22.8,
+    "estimatedPlasticReducedKg": 20.5,
+    "locationOrZone": "South Ward",
+    "notes": "Community sorting point",
+    "createdAt": "2026-12-03T11:10:00.000Z"
+  },
+  {
+    "id": "seed-1007",
+    "actionType": "collection",
+    "itemName": "Fishing line & net",
+    "quantityKg": 9.6,
+    "estimatedPlasticReducedKg": 9.6,
+    "locationOrZone": "Harbor Walk",
+    "notes": "Coastal habitat cleanup",
+    "createdAt": "2026-12-04T07:40:00.000Z"
+  },
+  {
+    "id": "8911ac83-eb5f-4d8a-943c-b996dffa709e",
+    "actionType": "collection",
+    "itemName": "pet bottles, plastic covers, scrab plastic of home needs",
+    "quantityKg": 1000,
+    "estimatedPlasticReducedKg": 1000,
+    "locationOrZone": "26thward banglore",
+    "notes": "fully plastic",
+    "createdAt": "2026-12-05T06:55:17.760Z"
+  },
+  {
+    "id": "c426fbb1-aaf1-4ba1-9bea-e53f5f5ffc55",
+    "actionType": "replacement",
+    "itemName": "pet bottles, plastic covers, scrab plastic of home needs",
+    "quantityKg": 0.12,
+    "estimatedPlasticReducedKg": 0.13,
+    "locationOrZone": "26thward banglore",
+    "notes": "fully plastic",
+    "createdAt": "2026-12-05T07:16:05.135Z"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "email": "admin@plastic-campaign.local",
+    "role": "admin",
+    "salt": "877f16c9624a21dab134e1a8fbe9c376",
+    "createdAt": "2026-12-09T10:25:25.217Z",
+    "passwordHash": "49360906df9e5474c90bda33cd8bfe0cc63efd7ae00021e8f150f73a161a397d9d7fb47ea3ec06f776b3f790bc714c2d8ba298d0a69dc6b7d4c73506158eb76a"
+  },
+  {
+    "id": "81e1806b-23d7-4c12-9e38-c95ddcf69ee1",
+    "email": "jashu@gmail.com",
+    "role": "user",
+    "salt": "588d13d16722f11e054309c1be20623e",
+    "passwordHash": "9bc95c11dab5f2e1de9e47ffe3a1cc859f0358797cf9bc2f0c2ca52ae25bce743b653ca5a6c7c4761ff52b8d2a7e34f500573beaccefdf04089f2165732e9840",
+    "createdAt": "2026-12-09T10:39:48.796Z"
+  },
+  {
+    "id": "eeab6875-b59f-4b2d-a6ed-4e86c08b7fcc",
+    "email": "narayana@gmail.com",
+    "role": "user",
+    "salt": "31eaae4f483edb9afd687041605106cd",
+    "passwordHash": "df221a580cca27caf3ba8043492d63cb6a3571463f12b954a22d975b5831858ed309ce3b27a36920b67400f9341a5c2d55991bbbde6f5b9f0f9a86a19a60bb34",
+    "createdAt": "2026-12-09T10:54:43.800Z"
+  },
+  {
+    "id": "fb44d7d0-d056-4f7e-8010-af761a118cd4",
+    "email": "gahana1@gmail.com",
+    "role": "user",
+    "salt": "7b46109b387c2ccfcf09b7d8a51b96b8",
+    "passwordHash": "f59fb2d2307290e12cb079b634bb05194e3a50845ff425bbae114804e9f03d59fa5c8a789753bd9e03b60bcd41a5207f204a53a8285d2f82d648f15af6061815",
+    "createdAt": "2026-12-09T11:09:40.195Z"
+  },
+  {
+    "id": "71094fdb-dd01-4fad-8baa-800c18a175a3",
+    "email": "test@example.com",
+    "role": "user",
+    "salt": "d38e3583a7f547a5c3aec45f56c43eeb",
+    "passwordHash": "1478642e3de14383857464853c0898005684b56f28ac27621c03e88977676a80442876f1a9dc71c903df4113db9d61479274500ff1b9c0b62272dc36a147cabe",
+    "createdAt": "2026-12-11T16:45:36.845Z"
+  }
+]

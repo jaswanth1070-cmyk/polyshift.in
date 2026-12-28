@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f5f1">
+  <meta name="description" content="Sign in to the Plastic Waste Reduction Campaign dashboard.">
+  <title>Sign in · Plastic Waste Reduction Campaign</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/login.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <a class="brand auth-brand" href="/login.html">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-name">Plastic Waste<span> / Reduction campaign</span></span>
+    </a>
+    <section class="auth-card" aria-labelledby="auth-title">
+      <p class="eyebrow">CAMPAIGN DASHBOARD</p>
+      <h1 id="auth-title">Welcome back.</h1>
+      <p class="auth-intro">Sign in to follow the work happening across our neighborhoods.</p>
+      <div class="auth-role-tabs" role="group" aria-label="Account type">
+        <button type="button" class="auth-role is-active" data-role="user" aria-pressed="true">Community user</button>
+        <button type="button" class="auth-role" data-role="admin" aria-pressed="false">Administrator</button>
+      </div>
+      <div class="google-signin" id="google-signin" hidden>
+        <button class="button google-button" id="google-button" type="button">
+          <span class="google-mark" aria-hidden="true">G</span>
+          Continue with Google
+        </button>
+        <div class="google-divider"><span>or use email</span></div>
+      </div>
+      <form id="auth-form">
+        <label class="field">Email address<input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+        <label class="field">Password<input name="password" type="password" autocomplete="current-password" minlength="12" required></label>
+        <p class="auth-error" id="auth-error" role="alert" aria-live="polite"></p>
+        <button class="button button-primary auth-submit" type="submit" id="auth-submit">Sign in</button>
+      </form>
+      <p class="auth-switch"><span id="auth-switch-prompt">New to the campaign?</span> <button type="button" id="auth-switch">Create an account</button></p>
+      <p class="auth-footnote" id="auth-footnote">Passwords must be at least 12 characters.</p>
+    </section>
+    <p class="auth-footer">FIELDNOTES <b>·</b> PLASTIC WASTE REDUCTION CAMPAIGN</p>
+  </main>
+</body>
+</html>
